@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="pt-BR" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://queijodeminasgeraisoficial.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://queijodeminasgeraisoficial.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://queijodeminasgeraisoficial.com/collections/meis.atom"/>
+  <title>Queijo de Minas</title>
+  <updated>2025-02-11T18:28:33-03:00</updated>
+  <author>
+    <name>Queijo de Minas</name>
+  </author>
+  <entry>
+    <id>https://queijodeminasgeraisoficial.com/products/8031736234178</id>
+    <published>2025-02-11T18:28:33-03:00</published>
+    <updated>2025-02-11T18:28:33-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://queijodeminasgeraisoficial.com/products/mel-puro-cremoso-300g-ideal-para-queijos"/>
+    <title>Mel Puro Cremoso  300G - Ideal Para Queijos</title>
+    <s:type></s:type>
+    <s:vendor>Queijo de Minas Gerais</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0654/8540/6402/files/8eea3b42ab_a6f25000-7e14-47cc-be23-6a8c00c57fbe.jpg?v=1739318513"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Queijo de Minas Gerais<br>
+        <strong>Tipo: </strong><br>
+        <strong>Preço: </strong>
+            29.94
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+                <p><font color="#000000" face="Arial, Helvetica, sans-serif"><span style="font-size: 16px;">Mel Cremoso, ideal para Queijos.</span></font></p>
+<p><span style="font-size:16px;"><strong>* FOTO ILUSTRATIVA, COMPLEMENTOS DA FOTO NÃO ACOMPANHAM O PEDIDO. </strong></span></p>
+<p><span style="font-size:16px;"><strong>* PRODUTO VAI EMBALADO;</strong></span></p>
+<p><span style="font-size:16px;"><strong>* CASO PRECISE RECEBER NO MESMO DIA, É SÓ CHAMAR NO WHATSAPP QUE COTAMOS UM FRETE EXPRESS;</strong></span></p>
+              </td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>escassez</s:tag>
+    <s:tag>Queijo</s:tag>
+    <s:variant>
+      <id>https://queijodeminasgeraisoficial.com/products/8031736234178</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">29.94</s:price>
+      <s:sku>SKU_1729573925749_430</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://queijodeminasgeraisoficial.com/products/8031736299714</id>
+    <published>2025-02-11T18:28:08-03:00</published>
+    <updated>2025-02-11T18:28:08-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://queijodeminasgeraisoficial.com/products/mel-puro-em-favo-400g"/>
+    <title>Mel Puro em Favo 400g</title>
+    <s:type></s:type>
+    <s:vendor>Queijo de Minas Gerais</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0654/8540/6402/files/147-v8sj0voxhb_e600107c-5fd1-4255-81df-9867302658e9.png?v=1739318515"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Queijo de Minas Gerais<br>
+        <strong>Tipo: </strong><br>
+        <strong>Preço: </strong>
+            47.94
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+                <p>Mel em Favo 400g</p>
+<p>Queijo NÃO acompanha o Pedido - Imagem ilustrativa</p>
+              </td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>escassez</s:tag>
+    <s:variant>
+      <id>https://queijodeminasgeraisoficial.com/products/8031736299714</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">47.94</s:price>
+      <s:sku>SKU_1729574047971_314</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
